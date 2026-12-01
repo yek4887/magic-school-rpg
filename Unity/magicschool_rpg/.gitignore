@@ -1,0 +1,23 @@
+# Unity가 자동으로 생성하는 폴더
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Bb]uild/
+/[Bb]uilds/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+
+# 개발 도구가 자동으로 생성하는 파일
+/.vs/
+/.idea/
+*.csproj
+*.sln
+*.slnx
+*.user
+*. pidb
+*.booproj
+
+# macOS 파일
+.DS_Store
